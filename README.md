@@ -4,7 +4,7 @@ Code for:
 
 > Steele, D. *Einstein gravity and conformal gravity on one mass axis: a recovery from Dynamic Theory.* In preparation.
 
-Sixteen Python scripts (131 checks) and two Lean files verify the derivations in the Supplementary Materials. The code index there gives the tag, such as [E1], that links each step to its script.
+Seventeen Python scripts (142 checks) and two Lean files verify the derivations in the Supplementary Materials. The code index there gives the tag, such as [E1], that links each step to its script.
 
 | Tag | File in `02_code` | Checks | Subject |
 |---|---|---|---|
@@ -24,6 +24,7 @@ Sixteen Python scripts (131 checks) and two Lean files verify the derivations in
 | P3 | `check16_thick_wall_numbers.py` | 2 | Numbers for thick walls |
 | P4 | `check18_vector_modes_and_wall_matter.py` | 3 | Vector ripples; matter anywhere on the axis |
 | P5 | `check19_davidson_mannheim_edge.py` | 3 | Davidson and Mannheim's smooth wall |
+| D1 | `check21_galaxies_and_acceleration.py` | 11 | Dark matter and dark energy |
 
 `fig_mass_axis.py` draws Figure 1. The recorded output of every run is in `03_results`.
 
@@ -35,7 +36,7 @@ python 02_code/check5_edge_gravity_two_sides.py   # one script
 python 02_code/fig_mass_axis.py 03_results/figures
 ```
 
-`run_all.py` compares the number of passed checks in each script with the table above. It should report 131 checks and no script that disagrees. Tested with the Python that comes with SageMath: Python 3.13.18, SymPy 1.14.0, SciPy 1.18.1, mpmath 1.4.1, NumPy 2.5.5. The figure also needs matplotlib.
+`run_all.py` compares the number of passed checks in each script with the table above. It should report 142 checks and no script that disagrees. Tested with the Python that comes with SageMath: Python 3.13.18, SymPy 1.14.0, SciPy 1.18.1, mpmath 1.4.1, NumPy 2.5.5. The figure also needs matplotlib.
 
 The Lean files need Lean 4 and Mathlib, both v4.34.1. From a project that has this Mathlib:
 
