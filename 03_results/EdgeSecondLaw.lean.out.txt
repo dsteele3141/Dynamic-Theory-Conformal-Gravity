@@ -1,0 +1,5 @@
+'EdgeSecondLaw.work_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeSecondLaw.no_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeSecondLaw.unlimited_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeSecondLaw.edge_energy_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

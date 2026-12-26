@@ -1,0 +1,27 @@
+[1] The edge's energy and the bending of the axis are the same thing
+  [PASS] sigma = -3A'(0)/kappa^2: inward > 0, flat = 0, outward < 0
+     sigma = 0 is DT's action with its boundary term and nothing on the edge: K_ab = 0, the GR-SM case.
+  [PASS] bulk: kappa^2 (energy density + pressure along the axis) = -3A''
+     So non-negative energy (null energy condition) in the bulk AND on the edge says one thing: reflected about the
+     edge, the log of the scale is a CONCAVE function along the mass axis. Inward satisfies it, flat is the limit, outward does not.
+[2] Three requirements: a 4D graviton, stability, and which case has both
+  [PASS] inward: norm of the massless graviton Int e^{2A} dy = l/2, finite; gives kappa4^2 = 2 kappa^2/l (check6)
+  [PASS] outward: the same norm diverges, so with the far metric fixed there is no 4D graviton
+  [PASS] inward: no growing mode (0 zeros with Re p > 0) and graviton residue +2: stable, WITH a graviton
+  [PASS] outward, far metric fixed: m = zeros of J1, each residue = +2 (2.0, 2.0, 2.0): stable, WITHOUT a graviton
+  [PASS]   and those modes are the whole kernel: their sum gives 1/Gamma (relative error 9.6e-10)
+  [PASS] outward, far metric free and scale-free: massless graviton residue -2 for any conformal coefficient: a ghost, UNSTABLE
+     => a 4D graviton + positive fluctuation energy select the INWARD side, and positive edge energy then follows.
+     Scope: tensor modes about a flat edge; far boundary fixed, or free without a scale of its own.
+[3] Does the inward side conserve mass? Particles tied to the edge
+     Rest energy m e^A falls away from the edge, so a free body is drawn along the mass axis; it must be bound.
+  [PASS] c = |M|l = 0.8: warped Dirac equations solved by K(c+1/2), K(c-1/2)
+  [PASS] c = |M|l = 3.0: warped Dirac equations solved by K(c+1/2), K(c-1/2)
+  [PASS] c = 1.5, m l = 0.001: leakage Gamma/m = 1.571e-6, formula 2pi(c-1/2)/Gamma(c+1/2)^2 (ml/2)^(2c-1) gives 1.571e-6
+  [PASS] c = 2.5, m l = 0.01: leakage Gamma/m = 1.963e-9, formula 2pi(c-1/2)/Gamma(c+1/2)^2 (ml/2)^(2c-1) gives 1.963e-9
+     Leakage along the mass axis IS non-conservation of mass (u4 not 0). Electron, M = 0.89 TeV (DT-YM's lower bound):
+       life > 1.2e24 yr needs |M|l > 4.83, i.e. l > 1.07e-18 m
+       life > 1e29 yr needs |M|l > 5.23, i.e. l > 1.16e-18 m
+       at the laboratory limit l = 14 micrometres: suppression exp(-1.78e+15)
+  [PASS] WKB exponent: Int sqrt(M^2 - m^2 e^{2y/l}) dy = M l [arccosh(M/m) - sqrt(1 - m^2/M^2)]
+ALL PASS

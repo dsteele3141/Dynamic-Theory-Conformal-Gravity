@@ -1,0 +1,10 @@
+[1] The 5D Einstein equations near the boundary, tested on random 5D metrics
+  [PASS] R_ab + 4G_ab = Ric + 2g' + tr(g')g - rho(2g'' - 2g'g^-1g' + tr(g')g'), R_rr likewise (max error 9e-16)
+[2] Solve order by order from an arbitrary boundary metric; compare with Mannheim's field equation
+  [PASS] the log term is trace-free without being told to be (1e-15)
+  [PASS] log term h4 = c x Bach, all 10 components, 4 random metrics with no symmetry (error 2e-16); c = 0.125000, 0.125000, 0.125000, 0.125000
+  [PASS] its action density: tr g2^2 - (tr g2)^2 = (Ric^2 - R^2/3)/4 = (C^2 - GB)/8 (7e-14)
+     So a smooth far boundary (no log term) <=> Bach = 0 <=> Mannheim's vacuum field equation, for every metric.
+[3] The Mannheim-Kazanas solution, with its linear (galactic) term
+  [PASS] B(r) = 1 - 3bg - b(2 - 3bg)/r + g r - k r^2: Bach and the log term vanish (3e-16); a spoiled B(r) gives 0.01
+ALL PASS

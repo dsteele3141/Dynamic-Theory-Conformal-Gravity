@@ -1,0 +1,21 @@
+[1] Pressure along the mass axis fixes how steeply the axis is curved
+  [PASS] P = 6A'^2/kappa^2, energy density u = -(3A'' + 6A'^2)/kappa^2 (total, vacuum part included)
+  [PASS] dP/dy = -4A'(u + P) = 12A'A''/kappa^2
+     With A' < 0: pressure rises with density <=> A'' < 0 <=> u + P > 0 (positive energy). One condition, three readings.
+[2] A wall is a place where the pressure rises
+  [PASS] wall energy = sqrt(3/2)(sqrt P1 - sqrt P2)/kappa; positive <=> P1 > P2 <=> l1 < l2 <=> Mannheim's S healthy (check13)
+  [PASS] the edge obeys the same formula with P = 0 before it: 3/(kappa^2 l2)
+     So the edge is the first rise of the pressure, from zero, and a wall is any later rise. Constant P between rises = constant curvature.
+[3] Zero density, zero pressure: P(0) = 0 <=> A'(0) = 0 <=> K_ab = 0 at the edge = GR-SM's condition
+     The surface x4 = 0 is then totally geodesic: free bodies there stay there (u4 = 0), no edge tension is needed,
+     and the axis is flat near zero density, curving only where the pressure has risen.
+[4] Smooth profile with two rises (thickness w), against the sharp edge + wall of check13
+  [PASS] w = 0.3: A'(0) = 0 and the pressure never falls
+  [PASS] w = 0.1: A'(0) = 0 and the pressure never falls
+  [PASS] Einstein coefficient Int e^{2A} dy finite, positive; first-order errors 0.252, 0.132, 0.068, 0.034; extrapolated to w = 0 it equals [l2 - (l2 - l1)phi^2]/2 (error 1e-05)
+  [PASS] full tensor kernel, w = 0.2: Gamma/p^2 -> that integral (error 1e-06)
+  [PASS] positive at every scale tried, next correction negative as in check13: no ghost
+     So Einstein gravity at the edge needs no edge tension: a smooth rise of the pressure gives it.
+[5] If the pressure never rises (P = 0 everywhere): A = 0, the flat axis; Int e^{2A} dy = L diverges, and GR-SM works per unit length.
+  [PASS] weak curvature: Int_0^L e^{2A} dy / L -> 1 as P -> 0 at fixed L
+ALL PASS

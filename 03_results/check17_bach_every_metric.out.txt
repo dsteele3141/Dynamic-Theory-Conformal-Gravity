@@ -1,0 +1,6 @@
+  [PASS] general Weyl tensor has 10 free components, Schouten 10: all of the curvature
+  [PASS] trace of this Riemann tensor is Ric
+  [PASS] 4 h4 = Bach/2, all 16 components, identically in P, W, Box P, DDJ: the log term is Bach/8 for every metric
+  [PASS] action density: C^2 - GB = 2(Ric^2 - R^2/3), identically
+     Equation for h4: matched to the 5D equations in check10 [1]. The identity with check10's numbers fixes all signs.
+ALL PASS

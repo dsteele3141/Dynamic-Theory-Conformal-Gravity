@@ -1,0 +1,5 @@
+  [PASS] phi'^2 = -3A''/k: it solves check15's background equation
+  [PASS] its potential is their sine-Gordon form: V = a^2 b^2/8 - (a^2 b^2/8)(1 + k a^2/3) sin^2(2 phi/a)
+  [PASS] at the edge: phi = 0, A' = 0, P = 0; P = (k a^4 b^2/24) tanh^2(beta w) rises steadily
+     So with phi read as mass density, Mannheim's own smooth brane is DT's edge, and V(phi) is an explicit equation of state.
+ALL PASS

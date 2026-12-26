@@ -1,0 +1,28 @@
+[1] Kernels follow from the mode functions
+  [PASS] p=0.3: both modes solve the bulk equation
+  [PASS] p=0.3: -h'/h = p K1/K2 inward, h'/h = p I1/I2 outward
+  [PASS] p=2.0: both modes solve the bulk equation
+  [PASS] p=2.0: -h'/h = p K1/K2 inward, h'/h = p I1/I2 outward
+[2] Inward side at long distance: Einstein term first, conformal (p^4 log p) term next
+  [PASS] Gamma = p^2/2 + (p^4/4)(log(p/2) + gamma_E) + o(p^4): remainder/p^4 = 0.00365, 6.53e-5, 9.4e-7
+  [PASS] Einstein coefficient +1/2 > 0: attractive gravity, healthy massless graviton
+[3] Inward side: no ghost and no tachyon in the exact kernel
+  [PASS] control: the counter finds the one zero of p - 3
+  [PASS] K1/K2 has no zero with Re p > 0 (|p| from 1e-3 to 200)
+  [PASS] continuum weight = 2/[pi^2 m^2 (J1^2 + Y1^2)], positive for every m
+[4] Local truncation p^2/2 + c p^4 with constant c (the November model's form, a R + b C^2)
+  [PASS] c=0.1: one extra pole at p^2 = -5.0 with residue -2.0, opposite to the graviton's +2 (massive ghost)
+  [PASS] c=-0.1: one extra pole at p^2 = 5.0 with residue -2.0, opposite to the graviton's +2 (tachyon)
+     The exact inward kernel [3] has neither: the extra pole comes from cutting the series, not from the 5D theory.
+     (Series kept with its logarithm: zeros with Re p > 0, |p| < 200 = 2)
+[5] Outward side (November's), metric held fixed at the far boundary
+  [PASS] Gamma(0) = 4: no massless graviton of its own
+  [PASS] poles of the edge propagator at m = zeros of J1 (Mannheim & Simbotin's discrete M4- spectrum)
+[6] Adding the edge's own Einstein term rho p^2
+     rho =  0.50: Einstein coefficient 1.00, tachyons 0
+     rho =  0.00: Einstein coefficient 0.50, tachyons 0
+     rho = -0.10: Einstein coefficient 0.40, tachyons 1
+     rho = -0.30: Einstein coefficient 0.20, tachyons 1
+     rho = -0.50: Einstein coefficient 0.00, tachyons 0
+  [PASS] rho = -1/2 leaves the conformal p^4 log p term alone: ratio 1.0000553, 1.0000005
+ALL PASS

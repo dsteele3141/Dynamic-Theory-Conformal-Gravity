@@ -1,0 +1,12 @@
+[1] Label of an ordinary solid: x4 = gamma/a0 = 100 micrometres; laboratory limit on l = 14 micrometres
+     If the label were the position, a solid's rest energy would be scaled by e^A = 7.9e-04 relative to a dilute gas
+  [PASS] the label cannot be the position on the curved axis: the shift would be of order one
+[2] Smallest curvature length for which the label could be the position: smooth edge, A = -(w/l) ln cosh(y/w), y << w: A = -y^2/(2 w l)
+     rest energies equal to 1e-06: sqrt(w l) > 0.071 m
+     rest energies equal to 1e-09: sqrt(w l) > 2.2 m
+  [PASS] sqrt(w l) would have to exceed 7 cm even at 1e-6, against l < 14 micrometres
+[3] Field modes at the edge: fermion profile scale 1/M, M = 0.89 TeV
+  [PASS] 1/M = 2.2e-19 m, far smaller than l = 14 micrometres (ratio 2e-14): the shift of the rest energy is negligible
+     So on a curved axis the position of matter is that of its field modes (GR-SM: 'there x4 is an argument, not a label'); the density of a
+     fluid stays a label. On GR-SM's flat axis the two could not be told apart, because no position on it is special.
+ALL PASS

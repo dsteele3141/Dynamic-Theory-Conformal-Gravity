@@ -1,0 +1,22 @@
+[A] One wall, a region on each side: A falls with slope -1/l2 before it and -1/l1 after it (Mannheim side | Einstein side)
+  [PASS] wall energy sigma = (3/kappa^2)(1/l1 - 1/l2) and Einstein coefficient (l1 - l2)/4kappa^2: product = -(3/4)(l1 - l2)^2/(kappa^4 l1 l2) <= 0
+     So with nothing else on the axis, positive energy and attractive gravity exclude each other.
+[B] DT's half-line: starts at an edge (x4 = 0, positive energy, slope -1/l2), wall at distance D, then infinite with l1
+  [PASS] wall position omega, both regions: L = (3/2kappa^2)(l2 - l1)(d omega/dt)^2
+  [PASS] so Mannheim's S is healthy <=> l1 < l2 <=> the wall's energy is positive
+     Total: L = sqrt(g)/(4kappa^2) [ l2 R - (l2 - l1)(omega^2 R + 6 (d omega)^2) ] + Weyl term + quartic, omega = phi = e^(-D/l2)
+            = Einstein (from the edge) + Mannheim's -(1/2)(dS)^2 - S^2 R/12 (from the wall). Einstein coefficient l2 - (l2 - l1)phi^2 > 0 always.
+[C] Same thing from the full 5D equations (tensor modes), measured at the edge
+  [PASS] D = 1.0: Gamma/p^2 -> [l2 - (l2 - l1)phi^2]/2 (error 2.7e-18)
+  [PASS] D = 3.0: Gamma/p^2 -> [l2 - (l2 - l1)phi^2]/2 (error 3.3e-18)
+  [PASS] next term p^4 (conformal gravity) grows with D at the rate -(l2^3 - l1^3)/(4 l2) (error 4.1e-7): the axis between edge and wall supplies it
+  [PASS] no ghost or tachyon: Gamma > 0 for real p from 1e-4 to 1e2; every mode has norm Int e^(2A) h^2 > 0
+[D] Gravity felt at the edge and at the wall (massless S)
+  [PASS] Einstein frame: R - 6q/(1 - q phi^2)^2 (d phi)^2: positive energy
+  [PASS] coupling to S: at the edge alpha^2 = q phi^2/3, at the wall alpha^2 = 1/(3 q phi^2)
+  [PASS] agrees with Kanno & Soda 2002 when the axis ends at the wall (q = 1): 3 + 2 omega_BD = 3/phi^2 (edge), 3 phi^2 (wall)
+  [PASS] matter at the edge: Psi/Phi = 1 - (2/3) q phi^2 + ...: normal light bending
+  [PASS] matter at the wall: 1/2 - Psi/Phi = 3(1 - q phi^2)/(2(1 + 3 q phi^2)) > 0, so below 1/2 (as check12)
+  [PASS] edge matter and wall matter attract: strength 1 + 1/3, light deflection 3/4 of the dynamical mass, for every D
+     Cassini (2 sigma, 1 - Psi/Phi < 2.5e-5): (l2 - l1)/l2 e^(-2D/l2) < 3.8e-05; for l1 << l2, D > 5.1 l2
+ALL PASS

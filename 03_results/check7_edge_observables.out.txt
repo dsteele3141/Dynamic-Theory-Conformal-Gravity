@@ -1,0 +1,22 @@
+[1] Spectral form of the exact kernel
+  [PASS] p = 0.5: massless graviton + positive continuum = 1/Gamma (relative error 1.5e-17)
+  [PASS] p = 3.0: massless graviton + positive continuum = 1/Gamma (relative error 3.9e-15)
+[2] Potentials of a point mass, relative to Newton's -G M/r
+     r =   0.1 l: Phi/Newton = 4.957507, Psi/Newton = 2.978754, gamma = 0.6008571
+     r =   1.0 l: Phi/Newton = 1.26058, Psi/Newton = 1.13029, gamma = 0.8966427
+     r =  10.0 l: Phi/Newton = 1.006074, Psi/Newton = 1.003037, gamma = 0.9969812
+     r = 100.0 l: Phi/Newton = 1.000067, Psi/Newton = 1.000033, gamma = 0.9999667
+  [PASS] long distance: Phi correction x r^2 = 0.666442 (2/3 expected)
+  [PASS] long distance: Psi correction x r^2 = 0.333221 (1/3 expected)
+     No linear term appears: the first correction to Newton falls faster than 1/r, it does not grow.
+[3] Binary pulsar: extra energy loss into the continuum, units of (omega l)^2
+     P/P_GR = 1 + 0.265873 (omega l)^2 for omega l << 1 (massive-mode factors taken from the November script)
+     PSR B1913+16 with l = 50 micrometres: correction = 1.5e-33 (measured to about 1e-3)
+[4] OUTWARD side with a free far-boundary metric: kernel for that metric, far cutoff e
+  [PASS] p = 0.1: edge's contribution = -(p^4/4) K1/I1
+  [PASS] p = 1.0: edge's contribution = -(p^4/4) K1/I1
+  [PASS] small p: -p^2/2, Einstein's term with the WRONG sign (November's a < 0, now with the edge's full weight)
+[5] Laboratory bound on l (INWARD side)
+  [PASS] l < 0.014 mm, i.e. 14 micrometres (68% confidence)
+     The potentials in [2] at the 50 micrometre separations tested: r/l = 3.6, exact/leading correction = 0.728
+ALL PASS

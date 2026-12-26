@@ -1,0 +1,19 @@
+[1] Kinetic term: flat far metric, edge at z = zeta(t)
+  [PASS] L = +(3l/2kappa^2) (d omega/dt)^2 up to a total derivative: a POSITIVE kinetic energy
+[2] Coupling to curvature: far metric R x S^3 (radius a, R = 6/a^2), exact solution of the bulk
+  [PASS] omega^2 term = -(l/4kappa^2) R omega^2; omega^4 term = 0 at the flat-edge tension
+  [PASS] extra tension delta adds -delta omega^4
+  [PASS] with S = sqrt(3l/kappa^2) omega: L = -(1/2)(dS)^2 - S^2 R/12 - lambda S^4, lambda = delta kappa^4/(9 l^2)
+     This is Mannheim's conformally coupled scalar, term by term (his Ricci scalar has the opposite sign convention).
+     A particle of mass m tied to the edge has action -m Int omega ds0: mass = h S with h = m sqrt(kappa^2/3l), his mass mechanism.
+[4] The Weyl term and its size. D = distance along the mass axis from edge to cut-off
+  [PASS] S = +(l^2 D/16 kappa^2) Int (C^2 - GB): coupling grows with D
+  [PASS] Einstein + Weyl: h k^2 (1 + k^2/M^2) h with 1/M^2 = lD/2
+     Range 1/M = sqrt(lD/2): between the curvature length and the length of the mass axis.
+[5] A point mass on the edge in this theory (check6 formulas, 1/Gamma = -2[1/k^2 - 1/(k^2 + M^2)])
+  [PASS] Phi = 1/k^2 - (4/3)/(k^2 + M^2), Psi = 1/k^2 - (2/3)/(k^2 + M^2)
+  [PASS] near (r << 1/M): attraction, Phi -> -(1/3)/r; far (r >> 1/M): repulsion, Phi -> +1/r
+     the force changes sign at r = 0.961/M
+  [PASS] light feels Phi + Psi = 2M - M^2 r + ...: no 1/r, a LINEAR potential, as Mannheim-Kazanas geometry has
+     Mannheim's local 1/r and linear terms come from the inner structure of extended sources, not computed here.
+ALL PASS
