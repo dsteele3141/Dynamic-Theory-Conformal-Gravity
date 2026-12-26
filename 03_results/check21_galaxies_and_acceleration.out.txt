@@ -7,12 +7,12 @@
 [2] Does Mannheim's universal linear potential act on matter at the edge?
   [PASS] in his metric B = 1 + gamma0 r a body released at rest accelerates inward at gamma0/2
   [PASS] dividing his metric by (1 + gamma0 r) gives static space of constant curvature K = -gamma0^2/4 (R = 6K)
-  [PASS] there the same body feels no force. A body of fixed mass at the edge follows this metric, so the linear term belongs to the case without the edge
+  [PASS] there a body of constant mass has no acceleration; with the mass transformed as S is, S -> sqrt(B) S, the motion is the same as in his metric
 [3] Range of S and the forces between bodies
   [PASS] if S reaches beyond the Solar System, matter at the wall attracts itself with more than 8700 times gravity (1/(3 q w^2) = 8772)
-     So where matter at the wall forms galactic halos, the range of S is expected to be far below galactic size.
-     Its gravity is then that of GR (check18): same G, same light bending, mass multiplied by the scale at the wall.
-[4] The range of S against the scale at the wall, w = 0.5
+     (Sharp-wall couplings, S massless on these scales.)
+     At distances where S and the massive states do not contribute, its gravity is that of GR (check18): same G, same light bending, mass multiplied by the scale at the wall.
+[4] Position of the peak against the scale at the wall, w = 0.5
      D = 1.5: scale 0.2810, mass 0.9614, mass/scale 3.42
      D = 2.0: scale 0.1705, mass 0.4916, mass/scale 2.88
      D = 2.5: scale 0.1034, mass 0.2634, mass/scale 2.55

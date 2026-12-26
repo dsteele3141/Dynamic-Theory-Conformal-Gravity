@@ -1,0 +1,15 @@
+     (1/sqrt g) delta(Int sqrt g C^2)/delta g_ab = c W^ab: c = -4.00000000000 -4.00000000000
+  [PASS] variation of the Weyl action is -4 W^ab, both components, on a metric with no special property
+     With L = -alpha_g C^2 + matter, T^ab = 2 delta S_m/delta g_ab: 8 alpha_g W^ab + T^ab = 0. Mannheim's W is -2 W here: 4 alpha_g W_M = T.
+     W^0_0 - W^r_r = (-1/6) B (rB)''''/r
+  [PASS] in his gauge W^0_0 - W^r_r = -(1/6) B (rB)''''/r, so (rB)''''/r = f = 3(T^0_0 - T^r_r)/(4 alpha_g B), his equation, exactly
+  [PASS] star: interior solution satisfies (rB)''''/r = f; B and three derivatives match -2 beta/r + gamma r outside
+     2 beta = (1/6) Int s^4 f, gamma = -(1/2) Int s^2 f. Dust: T^0_0 = -rho, f = -3 rho/(4 alpha_g B): alpha_g < 0 gives beta > 0, gamma < 0.
+  [PASS] force: r^2 Phi' = (4/3)(1 + mu r) x - 1, attractive where (1 + mu r) x > 3/4
+  [PASS] light: r^2 (Phi + Psi)' = 2[(1 + mu r) x - 1]
+  [PASS] (1 + u) exp(-u) sinh(u)/u < 1 is the same statement as tanh(u) < u
+  [PASS] control: a point mass at mu r = 1/2 attracts although Psi/Phi = 3.11, so the ratio alone decides nothing
+  [PASS] B = 1 + gamma0 r is conformal to curvature K = -gamma0^2/4 for EITHER sign of gamma0
+  [PASS] far metric free: Gamma = -p^2/2 + p^4 (al - gamma_E + 3/4)/4: no logarithm; a change of cut-off shifts alpha_g and nothing else
+  [PASS] ell = 2: 2/(ell p^2) + sum over states = K2/(p K1); without the factor 1/ell it fails
+ALL PASS

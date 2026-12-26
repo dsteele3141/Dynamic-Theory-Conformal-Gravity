@@ -1,0 +1,29 @@
+[1] The trace condition left by the anomaly: C^2 - Euler + (2/3) Box R = 0 in the frame of the far metric (the Box R part is a finite R^2 counterterm)
+  [PASS] sqrt(g) C^2 is unchanged by a rescaling g -> exp(2 sigma) g (0)
+  [PASS] sqrt(g)(Euler - 2/3 Box R) changes by 4 sqrt(g) Delta_4 sigma exactly, LINEAR in sigma (4.9e-32)
+     So the condition is a linear fourth-order wave equation for the frame, solvable near any smooth spacelike surface. S^2 g, which matter measures, does not depend on the frame.
+  [PASS] example: de Sitter space (S^2 g) from a FLAT far metric and a moving end S = 1/(H T) solves the equation of S with lambda = -H^2/2, and the anomaly is zero
+[2] Light on the outward side: r^2 (Phi + Psi)'/(2G'M) from the poles of the complete response (GR: +1 with G)
+  [PASS] L = 100: lightest mass 0.14154265 (mu = 0.14142136), residue 2.010017
+     D/ell =     100, mu r = 0.5: -0.085778, heavier states add 1.9e-5
+     D/ell =     100, mu r = 1.0: -0.26087, heavier states add 4.8e-11
+     D/ell =     100, mu r = 3.0: -0.80024, heavier states add 4.1e-34
+     D/ell =   10000, mu r = 0.5: -0.09016, heavier states add 2.0e-57
+     D/ell =   10000, mu r = 1.0: -0.26421, heavier states add 5.8e-116
+     D/ell =   10000, mu r = 3.0: -0.80085, heavier states add 8.0e-351
+     D/ell = 1000000, mu r = 0.5: -0.090204, heavier states add 6.1e-586
+     D/ell = 1000000, mu r = 1.0: -0.26424, heavier states add 5.6e-1174
+     D/ell = 1000000, mu r = 3.0: -0.80085, heavier states add 7.0e-3527
+  [PASS] at distances of order 1/mu the gradient is negative and the heavier states are negligible
+  [PASS] nearer in, from r = 10 ell, it lies between -0.99 and +1e-14 for D/ell from 100 to 1e22: light is bent away or not measurably, never towards the body as in GR
+     Extended bodies: a ray at distance b from the centre, deflection in units of 4G'M/b (GR: +1), A = -1 + Sum c(m) F(m) (m b) K1(m b)
+  [PASS] control: a ray only ell/100 above a shell of thickness ell/100 is bent towards it (0.107459, 20 poles)
+     D/ell = 1e+02, R = 1e+01 ell, ray 10 ell above the surface: -0.8082, heavier states add less than 6.6e-18
+     D/ell = 1e+04, R = 1e+02 ell, ray 10 ell above the surface: -0.4546, heavier states add less than 1.5e-18
+     D/ell = 1e+08, R = 1e+04 ell, ray 10 ell above the surface: -0.3927, heavier states add less than 1.5e-19
+     D/ell = 1e+16, R = 1e+06 ell, ray 10 ell above the surface: -0.0004542, heavier states add less than 1.5e-20
+  [PASS] a ray that clears the surface by 10 ell: no body of non-negative density bends it towards itself measurably (between -1 and +1e-13; GR +1)
+[3] Scalar ripples, directly in g = exp(2A) phi
+  [PASS] (exp(-2A) g'/f'^2)' = exp(-2A)(-2A'' - m^2 exp(-2A)) g/f'^2 is the ripple equation (same factor for two unrelated g, m^2)
+     For m^2 <= 0 and g(0) > 0, g'(0) = 0 the right side is positive, so g grows and Int u^2 dz = Int exp(-4A) g^2/f'^2 dy diverges: no such mode.
+ALL PASS

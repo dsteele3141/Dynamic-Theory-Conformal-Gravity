@@ -67,7 +67,7 @@ tc = []; er = []; e2 = []; e3 = []
 for k in range(4):
     h4, B, gi, W2, GB, Q, t2, t1 = solve(rand_metric(J, 4)); c = (h4*B).sum()/(B*B).sum(); tc.append(c); er.append(abs(h4 - c*B).max()/abs(B).max()); e2.append(abs(np.trace(gi @ h4))/abs(h4).max()); e3.append(abs(Q - (W2 - GB)/2)/abs(Q) + abs(t2 - t1**2 - Q/4)/abs(Q))
 ok("the log term is trace-free without being told to be (%.0e)" % max(e2), max(e2) < 1e-8)
-ok("log term h4 = c x Bach, all 10 components, 4 random metrics with no symmetry (error %.0e); c = %s" % (max(er), ", ".join("%.6f" % c for c in tc)), max(er) < 1e-8 and np.ptp(tc) < 1e-8)
+ok("log term h4 = c x Bach, all 10 components, 4 random metrics with no symmetry (error %.0e); c = %s" % (max(er), ", ".join("%.6f" % c for c in tc)), max(er) < 1e-8 and max(abs(c - 0.125) for c in tc) < 1e-8)
 ok("its action density: tr g2^2 - (tr g2)^2 = (Ric^2 - R^2/3)/4 = (C^2 - GB)/8 (%.0e)" % max(e3), max(e3) < 1e-8)
 print("     So a smooth far boundary (no log term) <=> Bach = 0 <=> Mannheim's vacuum field equation, for every metric.")
 print("[3] The Mannheim-Kazanas solution, with its linear (galactic) term")

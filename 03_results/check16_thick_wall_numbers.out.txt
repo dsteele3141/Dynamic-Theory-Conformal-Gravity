@@ -1,11 +1,11 @@
 [1] Growing modes
-  [PASS] w = 0.5: slope at m^2 = 0 is 2A''(0) Int e^{2A} = -3.091 (numerical -3.090), falling for m^2 < 0: -3.09, -3.12, -3.30, -4.51
-  [PASS] w = 0.3: slope at m^2 = 0 is 2A''(0) Int e^{2A} = -4.508 (numerical -4.506), falling for m^2 < 0: -4.51, -4.55, -4.67, -5.60
-[2] What Mannheim's S becomes when the wall is thick: a resonance with a mass
-     w = 0.5, D = 1.5, D/w = 3.0, wall scale factor 0.281: peaks at m = 0.9614 (height 3.1e-02, width < 6.4e-02); background 4.3e-12 (m = 0.01) to 4.7e-02 (m = 2)
-     w = 0.5, D = 2.0, D/w = 4.0, wall scale factor 0.171: peaks at m = 0.4916 (height 1.8e-02, width < 3.3e-02); background 1.4e-11 (m = 0.01) to 2.6e-02 (m = 2)
-     w = 0.5, D = 2.5, D/w = 5.0, wall scale factor 0.103: peaks at m = 0.2634 (height 1.2e-02, width < 1.7e-02); background 4.5e-11 (m = 0.01) to 2.3e-02 (m = 2)
-     w = 0.3, D = 1.5, D/w = 5.0, wall scale factor 0.256: peaks at m = 0.6090 (height 5.5e-01, width < 6.0e-03); background 9.2e-16 (m = 0.01) to 2.6e-03 (m = 2)
-     w = 0.3, D = 2.0, D/w = 6.7, wall scale factor 0.155: peaks at m = 0.2531 (height 2.3e+00, width < 0.0e+00); background 6.6e-15 (m = 0.01) to 6.7e-04 (m = 2)
-     w = 0.2, D = 1.5, D/w = 7.5, wall scale factor 0.245: peaks at m = 0.2834 (height 1.3e-02, width < 0.0e+00); background 1.2e-20 (m = 0.01) to 1.1e-04 (m = 2)
+  [PASS] w = 0.5: slope at m^2 = 0 is 2A''(0) Int e^{2A} = -3.091 (numerical, at y = 0.001 and m^2 = -1e-6: -3.090), falling for m^2 < 0: -3.09, -3.12, -3.30, -4.51
+  [PASS] w = 0.3: slope at m^2 = 0 is 2A''(0) Int e^{2A} = -4.508 (numerical, at y = 0.001 and m^2 = -1e-6: -4.506), falling for m^2 < 0: -4.51, -4.55, -4.67, -5.60
+[2] What Mannheim's S becomes when the wall is thick: position of the peak in |Im u/u_y|
+     w = 0.5, D = 1.5, D/w = 3.0, wall scale factor 0.281: peaks at m = 0.9614; background 4.3e-12 (m = 0.01) to 4.7e-02 (m = 2)
+     w = 0.5, D = 2.0, D/w = 4.0, wall scale factor 0.171: peaks at m = 0.4916; background 1.4e-11 (m = 0.01) to 2.6e-02 (m = 2)
+     w = 0.5, D = 2.5, D/w = 5.0, wall scale factor 0.103: peaks at m = 0.2634; background 4.5e-11 (m = 0.01) to 2.3e-02 (m = 2)
+     w = 0.3, D = 1.5, D/w = 5.0, wall scale factor 0.256: peaks at m = 0.6090; background 9.2e-16 (m = 0.01) to 2.6e-03 (m = 2)
+     w = 0.3, D = 2.0, D/w = 6.7, wall scale factor 0.155: peaks at m = 0.2531; background 6.6e-15 (m = 0.01) to 6.7e-04 (m = 2)
+     w = 0.2, D = 1.5, D/w = 7.5, wall scale factor 0.245: peaks at m = 0.2834; background 1.2e-20 (m = 0.01) to 1.1e-04 (m = 2)
 DONE

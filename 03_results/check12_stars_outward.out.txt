@@ -2,17 +2,17 @@
   [PASS] uniform ball by direct integration: Yukawa part = F m e^(-Mr)/r, F m = Int rho sinh(Ms)/(Ms)
   [PASS] F = 1 + M^2 <s^2>/6 + ... (here <s^2> = 3R^2/5)
 [2] Comparison with Mannheim's source formulas: 2 beta = (1/6) Int r^4 f, gamma = -(1/2) Int r^2 f
-  [PASS] light: terms of order M^2 are -2beta/r + gamma r with exactly his beta and gamma
-  [PASS] alpha_g = -l^2 D/16kappa^2 < 0 (check11) gives f > 0 and beta > 0: a star's 1/r term ATTRACTS. The sign is fixed, not chosen
+  [PASS] terms of order M^2 in Phi + Psi contain the same two moments of the source as his beta and gamma (his B itself: check27)
+  [PASS] alpha_g = -l^2 D/16kappa^2 < 0 (check11) gives f > 0 and beta > 0: a star's 1/r term ATTRACTS
      The same sign gives gamma < 0 for a star of ordinary matter. His galaxy fits use gamma* > 0 for stars.
 [3] Light bending near any star (no assumption on F, not even its sign)
-  [PASS] Psi/Phi = (1 - 2x/3)/(1 - 4x/3); attraction needs x > 3/4
-  [PASS] 1/2 - Psi/Phi = 3/(2(4x - 3)) > 0: wherever Phi attracts, Psi/Phi < 1/2
+  [PASS] Psi/Phi = (1 - 2x/3)/(1 - 4x/3); Phi < 0 needs x > 3/4 (for the force see check27)
+  [PASS] 1/2 - Psi/Phi = 3/(2(4x - 3)) > 0: wherever Phi < 0, Psi/Phi < 1/2
   [PASS] limits: point mass (x = 1) -> -1; extreme structure (x -> oo) -> 1/2
-     GR and Cassini: 1. So the light test removes the outward side for every star, whatever the quantisation.
+     GR and Cassini: 1. The test that covers every spherical star is that of the gradient of Phi + Psi, in check27.
   [PASS] consistency: with S constant, R = 0 outside the star (R ~ laplacian of 2Psi - Phi)
 [4] Mannheim's universal galaxy term gamma0 comes from the cosmos, not from stars
-  [PASS] metric with +gamma0 r is conformal to static space of curvature K = -gamma0^2/4
+  [PASS] metric with gamma0 r is conformal to static space of curvature K = -gamma0^2/4
      Outward expansion law: H^2 = -(|kappa4^2|/3)(rho + lambda S^4) - K/a^2 (check6 sign).
      With rho > 0 and lambda >= 0, H^2 >= 0 forces K < 0, hence a universal linear term with gamma0 = 2 sqrt(-K) of the size of the
      cosmic curvature. Its sign (+) is the one his galaxy fits need.

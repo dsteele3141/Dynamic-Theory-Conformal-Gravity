@@ -30,16 +30,16 @@ def peak(job):
     w, D = job; ms = np.geomspace(.01, 2., 160); r = resp(ms, w, D); out = []
     for j in range(1, len(ms) - 1):
         if r[j] > r[j-1] and r[j] > r[j+1]:
-            z = np.linspace(ms[j-1], ms[j+1], 81); v = resp(z, w, D); k = int(np.argmax(v)); h = np.where(v > v[k]/2)[0]; out.append((z[k], v[k], z[h[-1]] - z[h[0]]))
+            z = np.linspace(ms[j-1], ms[j+1], 81); v = resp(z, w, D); k = int(np.argmax(v)); out.append((z[k], v[k]))
     return w, D, np.exp(mk(w, D)[0](D)), out, r[0], r[-1]
 if __name__ == '__main__':
     print("[1] Growing modes")
     for w, D in ((.5, 2.), (.3, 2.)):
         a0 = mk(w, D)[0]; I0 = quad(lambda s: np.exp(2*a0(s)), 0, 30, limit=300)[0]; A20 = -(1/l2 + (1/l1 - 1/l2)/np.cosh(D/w)**2)/w
         v = [slope(-q, w, D).real for q in (1e-6, .01, .1, 1., 10.)]
-        ok("w = %.1f: slope at m^2 = 0 is 2A''(0) Int e^{2A} = %.3f (numerical %.3f), falling for m^2 < 0: %s" % (w, 2*A20*I0, v[0], ", ".join("%.2f" % q for q in v[1:])), abs(v[0]/(2*A20*I0) - 1) < 2e-2 and all(np.diff(v) < 0))
-    print("[2] What Mannheim's S becomes when the wall is thick: a resonance with a mass")
+        ok("w = %.1f: slope at m^2 = 0 is 2A''(0) Int e^{2A} = %.3f (numerical, at y = 0.001 and m^2 = -1e-6: %.3f), falling for m^2 < 0: %s" % (w, 2*A20*I0, v[0], ", ".join("%.2f" % q for q in v[1:])), abs(v[0]/(2*A20*I0) - 1) < 2e-2 and all(np.diff(v) < 0))
+    print("[2] What Mannheim's S becomes when the wall is thick: position of the peak in |Im u/u_y|")
     with Pool(6) as P:
         for w, D, a, o, lo, hi in P.map(peak, [(.5, 1.5), (.5, 2.), (.5, 2.5), (.3, 1.5), (.3, 2.), (.2, 1.5)]):
-            print("     w = %.1f, D = %.1f, D/w = %.1f, wall scale factor %.3f: peaks at m = %s; background %.1e (m = 0.01) to %.1e (m = 2)" % (w, D, D/w, a, ", ".join("%.4f (height %.1e, width < %.1e)" % q for q in o) or "none", lo, hi))
+            print("     w = %.1f, D = %.1f, D/w = %.1f, wall scale factor %.3f: peaks at m = %s; background %.1e (m = 0.01) to %.1e (m = 2)" % (w, D, D/w, a, ", ".join("%.4f" % q[0] for q in o) or "none", lo, hi))
     print("DONE")

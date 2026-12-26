@@ -4,7 +4,7 @@ Code for:
 
 > Steele, D. *Einstein gravity and conformal gravity on one mass axis: a recovery from Dynamic Theory.* In preparation.
 
-Seventeen Python scripts (142 checks) and two Lean files verify the derivations in the Supplementary Materials. The code index there gives the tag, such as [E1], that links each step to its script.
+Twenty Python scripts (172 checks) and two Lean files verify the derivations in the Supplementary Materials. The code index there gives the tag, such as [E1], that links each step to its script.
 
 | Tag | File in `02_code` | Checks | Subject |
 |---|---|---|---|
@@ -18,6 +18,9 @@ Seventeen Python scripts (142 checks) and two Lean files verify the derivations 
 | F2 | `check17_bach_every_metric.py`, `lean/BachLogTerm.lean` | 4 | The same identity, exactly, for every metric |
 | F3 | `check11_edge_as_mannheim_scalar.py` | 9 | Mannheim's scalar field as a position |
 | F4 | `check12_stars_outward.py` | 9 | Stars and light bending on the outward side |
+| F5 | `check27_sources_and_signs.py` | 10 | Field equation with matter; stars and signs |
+| F6 | `check28_long_axis.py` | 11 | The limit of a long axis |
+| F7 | `check29_frame_and_range.py` | 9 | The choice of frame; light with all massive states |
 | B1 | `check13_both_on_one_axis.py` | 13 | Both theories on one axis |
 | P1 | `check14_why_walls.py` | 10 | The edge and the wall as rises of the pressure |
 | P2 | `check15_field_carrying_pressure.py` | 6 | The field that carries the pressure; scalar ripples |
@@ -31,12 +34,12 @@ Seventeen Python scripts (142 checks) and two Lean files verify the derivations 
 ## Running
 
 ```
-python 02_code/run_all.py                      # all scripts; about a minute
+python 02_code/run_all.py [output folder]      # all scripts, four at a time; about a minute
 python 02_code/check5_edge_gravity_two_sides.py   # one script
 python 02_code/fig_mass_axis.py 03_results/figures
 ```
 
-`run_all.py` compares the number of passed checks in each script with the table above. It should report 142 checks and no script that disagrees. Tested with the Python that comes with SageMath: Python 3.13.18, SymPy 1.14.0, SciPy 1.18.1, mpmath 1.4.1, NumPy 2.5.5. The figure also needs matplotlib.
+`run_all.py` compares the number of passed checks in each script with the table above. It should report 172 checks and no script that disagrees. Tested with the Python that comes with SageMath: Python 3.13.18, SymPy 1.14.0, SciPy 1.18.1, mpmath 1.4.1, NumPy 2.5.5. The figure also needs matplotlib.
 
 The Lean files need Lean 4 and Mathlib, both v4.34.1. From a project that has this Mathlib:
 

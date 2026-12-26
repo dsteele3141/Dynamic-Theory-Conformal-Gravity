@@ -5,7 +5,7 @@
 [2] A scalar f(y) (function of gamma): pressure always rises with density
   [PASS] background: f'^2 = -3A'', so dP/dy = -4A'f'^2 >= 0 for ANY potential
 [3] Scalar ripples: metric (1 + 2 Phi), (1 - 4 Phi) dy^2, field df; u = e^{A/2} Phi/f', theta = A'/(e^{3A/2} f')
-  [PASS] constraint: df = 3(Phi' + 2A'Phi)/f' (sign as solved)
+  [PASS] constraint: df = -3(Phi' + 2A'Phi)/f'
   [PASS] all linearised Einstein equations hold identically for -u_zz + (theta_zz/theta) u = m^2 u
 [4] No growing scalar mode and no massless one, for any smooth profile with P(0) = 0
   [PASS] m = 0 solution: Phi = 1 + 2A' e^{-2A} Int_y^oo e^{2A} dy

@@ -1,10 +1,10 @@
 [a] Vector ripple h_{x5} = v(y) cos(m t) (transverse; the other vector part is a coordinate choice)
   [PASS] (x5): (m^2/2) e^{-2A} v cos(mt) = 0, so only m = 0 is possible
   [PASS] (xt): (e^{2A} v)' = 0 up to a factor, so v = c e^{-2A}
-     v is odd about the edge, so v(0) = 0 and c = 0. No vector modes at all.
+     The edge carries no shear stress, so the shear part of K_ab, d_(i v_j), vanishes there: v(0) = 0 and c = 0. No vector modes at all.
 [b] The long-distance field: e^{2A(y)} x (any Ricci-flat 4D metric) + dy^2, with the scalar unchanged
   [PASS] Schwarzschild on every surface solves the full 5D equations exactly, for any pressure profile
      Modes: one massless graviton (norm Int e^{2A}), no massless scalar (check15), no vector. So beyond the range of S and of the
      continuum, the field of matter ANYWHERE on the axis is this one: Newton, Psi = Phi, normal lensing, the same G = kappa^2/(8 pi Int e^{2A} dy)
-     at the edge, with the source's 4D energy m e^{A(position)}. The 3/4 ratio of check13 is confined to the range of S.
+     at the edge, with the source's 4D energy m e^{A(position)}. The 3/4 ratio of check13 belongs to a sharp wall, where S is massless.
 ALL PASS

@@ -31,17 +31,17 @@ def main():
     gh = sp.diag(sp.simplify(ghat_tt), sp.simplify(ghat_rr), X4[1]**2/B, X4[1]**2*sp.sin(X4[2])**2/B)
     Eh, _ = einstein(gh, X4); trE = sp.simplify(sum(Eh[i, i] for i in range(4)))
     ok("dividing his metric by (1 + gamma0 r) gives static space of constant curvature K = -gamma0^2/4 (R = 6K)", zero(-trE - 6*(-K0**2/4)))
-    ok("there the same body feels no force. A body of fixed mass at the edge follows this metric, so the linear term belongs to the case without the edge", zero(acc(gh)))
+    ok("there a body of constant mass has no acceleration; with the mass transformed as S is, S -> sqrt(B) S, the motion is the same as in his metric", zero(acc(gh)) and zero(acc(gh) - (1 + K0*r)*K0/2 - (1 + K0*r)*acc(mb)))
     print("[3] Range of S and the forces between bodies")
     q, w = sp.symbols('q omega', positive=True); lim = 3.8e-5     # Cassini: q w^2 < 3.8e-5 if the range exceeds the Solar System
     s_ww = 1/(3*lim)
     ok("if S reaches beyond the Solar System, matter at the wall attracts itself with more than 8700 times gravity (1/(3 q w^2) = %.0f)" % s_ww, s_ww > 8700)
-    print("     So where matter at the wall forms galactic halos, the range of S is expected to be far below galactic size.")
-    print("     Its gravity is then that of GR (check18): same G, same light bending, mass multiplied by the scale at the wall.")
+    print("     (Sharp-wall couplings, S massless on these scales.)")
+    print("     At distances where S and the massive states do not contribute, its gravity is that of GR (check18): same G, same light bending, mass multiplied by the scale at the wall.")
 if __name__ == '__main__':
     main()
     import check16_thick_wall_numbers as c16
-    print("[4] The range of S against the scale at the wall, w = 0.5")
+    print("[4] Position of the peak against the scale at the wall, w = 0.5")
     with Pool(5) as p: R = p.map(c16.peak, [(.5, d) for d in (1.5, 2., 2.5, 3., 3.5)])
     a = np.array([v[2] for v in R]); m = np.array([max(v[3], key=lambda z: z[1])[0] if v[3] else np.nan for v in R])
     for u, v, d in zip(a, m, R): print("     D = %.1f: scale %.4f, mass %.4f, mass/scale %.2f" % (d[1], u, v, v/u))

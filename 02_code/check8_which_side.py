@@ -58,12 +58,9 @@ for c, x in ((mpf('1.5'), mpf('0.001')), (mpf('2.5'), mpf('0.01'))):
     ok("c = %s, m l = %s: leakage Gamma/m = %s, formula 2pi(c-1/2)/Gamma(c+1/2)^2 (ml/2)^(2c-1) gives %s" % (nstr(c, 2), nstr(x, 2), nstr(rat, 4), nstr(W(x, c), 4)), abs(rat/W(x, c) - 1) < 0.02)
 mp.dps = 20
 yr = mpf('3.156e7'); hb = mpf('6.582e-22'); me = mpf('0.511'); hc = mpf('1.97327e-13')      # MeV s, MeV, MeV m
-print("     Leakage along the mass axis IS non-conservation of mass (u4 not 0). Electron, M = 0.89 TeV (DT-YM's lower bound):")
 M = mpf('0.89e6')
-for tau in ('1.2e24', '1e29'):       # 1.2e24 yr: invisible electron decay, 90% CL (Abgrall 2017, PDG listing)
-    lim = hb/(mpf(tau)*yr*me); c = findroot(lambda c: log10(W(me*c/M, c)) - log10(lim), 6)
-    print("       life > %s yr needs |M|l > %s, i.e. l > %s m" % (tau, nstr(c, 3), nstr(c*hc/M, 3)))
+print("     This applies to a bound particle without conserved charge. Net charge cannot be lost: it is four-dimensional and conserved exactly.")
 lm = mpf('1.4e-5'); q = 2*M*lm/hc*(acosh(M/me) - sqrt(1 - (me/M)**2))
-print("       at the laboratory limit l = 14 micrometres: suppression exp(-%s)" % nstr(q, 3))
+print("       example, a neutral particle with M = 0.89 TeV, m = 0.511 MeV and l = 14 micrometres: suppression exp(-%s)" % nstr(q, 3))
 v = quad(lambda t: sqrt(1 - (mpf('0.1')*exp(t))**2), [0, log(10)]); ok("WKB exponent: Int sqrt(M^2 - m^2 e^{2y/l}) dy = M l [arccosh(M/m) - sqrt(1 - m^2/M^2)]", abs(v - (acosh(mpf(10)) - sqrt(1 - mpf('0.01')))) < 1e-8)
 print("ALL PASS")

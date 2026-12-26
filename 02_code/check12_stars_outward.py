@@ -14,16 +14,16 @@ ok("F = 1 + M^2 <s^2>/6 + ... (here <s^2> = 3R^2/5)", sp.simplify(sp.series(Fb/m
 print("[2] Comparison with Mannheim's source formulas: 2 beta = (1/6) Int r^4 f, gamma = -(1/2) Int r^2 f")
 a2 = sp.symbols('a2', positive=True)                               # <s^2>
 light = sp.expand(sp.series((1 - (1 + M**2*a2/6)*sp.exp(-M*r)), M, 0, 3).removeO()/r*2*m)
-N = 2*m*M**2                                                       # N = Int r^2 f
-ok("light: terms of order M^2 are -2beta/r + gamma r with exactly his beta and gamma", sp.simplify(light.coeff(M, 2)*M**2 - (-(a2*N/6)/r - N*r/2)) == 0)
-ok("alpha_g = -l^2 D/16kappa^2 < 0 (check11) gives f > 0 and beta > 0: a star's 1/r term ATTRACTS. The sign is fixed, not chosen", bool((a2*N/6).is_positive))
+N = 2*m*M**2                                                       # normalisation of the density moments (his f has its own, see check27)
+ok("terms of order M^2 in Phi + Psi contain the same two moments of the source as his beta and gamma (his B itself: check27)", sp.simplify(light.coeff(M, 2)*M**2 - (-(a2*N/6)/r - N*r/2)) == 0)
+ok("alpha_g = -l^2 D/16kappa^2 < 0 (check11) gives f > 0 and beta > 0: a star's 1/r term ATTRACTS", bool((a2*N/6).is_positive))
 print("     The same sign gives gamma < 0 for a star of ordinary matter. His galaxy fits use gamma* > 0 for stars.")
 print("[3] Light bending near any star (no assumption on F, not even its sign)")
 g = sp.simplify((1 - Q(2, 3)*x)/(1 - Q(4, 3)*x))                   # Psi/Phi, x = F e^(-Mr)
-ok("Psi/Phi = (1 - 2x/3)/(1 - 4x/3); attraction needs x > 3/4", sp.simplify(g - (3 - 2*x)/(3 - 4*x)) == 0)
-ok("1/2 - Psi/Phi = 3/(2(4x - 3)) > 0: wherever Phi attracts, Psi/Phi < 1/2", sp.simplify(Q(1, 2) - g - 3/(2*(4*x - 3))) == 0)
+ok("Psi/Phi = (1 - 2x/3)/(1 - 4x/3); Phi < 0 needs x > 3/4 (for the force see check27)", sp.simplify(g - (3 - 2*x)/(3 - 4*x)) == 0)
+ok("1/2 - Psi/Phi = 3/(2(4x - 3)) > 0: wherever Phi < 0, Psi/Phi < 1/2", sp.simplify(Q(1, 2) - g - 3/(2*(4*x - 3))) == 0)
 ok("limits: point mass (x = 1) -> -1; extreme structure (x -> oo) -> 1/2", g.subs(x, 1) == -1 and sp.limit(g, x, sp.oo) == Q(1, 2))
-print("     GR and Cassini: 1. So the light test removes the outward side for every star, whatever the quantisation.")
+print("     GR and Cassini: 1. The test that covers every spherical star is that of the gradient of Phi + Psi, in check27.")
 rr = lambda A, B: sp.simplify(sp.diff(r**2*sp.diff(2*B - A, r), r)/r**2)
 ok("consistency: with S constant, R = 0 outside the star (R ~ laplacian of 2Psi - Phi)", rr((1 - Q(4, 3)*x*sp.exp(-M*r))/r, (1 - Q(2, 3)*x*sp.exp(-M*r))/r) == 0)
 print("[4] Mannheim's universal galaxy term gamma0 comes from the cosmos, not from stars")
@@ -35,7 +35,7 @@ Om = (1 - G0**2*rh**2/16)**2/(1 - G0*rh/4)**4                      # conformal f
 lhs = (1/B**2, r**2/B)                                             # (dr^2, dO) parts divided by the dt^2 part
 rhs = (sp.diff(rh, r)**2/(1 + G0**2*rh**2/(-16))**2, rh**2/(1 - G0**2*rh**2/16)**2)
 vals = [{r: Q(1, 3), G0: 2}, {r: 2, G0: Q(3, 2)}, {r: 5, G0: Q(1, 5)}]
-ok("metric with +gamma0 r is conformal to static space of curvature K = -gamma0^2/4", all(abs(sp.N((lhs[i] - rhs[i]).subs(v), 30)) < 1e-25 for i in (0, 1) for v in vals))
+ok("metric with gamma0 r is conformal to static space of curvature K = -gamma0^2/4", all(abs(sp.N((lhs[i] - rhs[i]).subs(v), 30)) < 1e-25 for i in (0, 1) for v in vals))
 H2, G, rhoc, lam, k, A = sp.symbols('H2 G rho lam k A', real=True)
 print("     Outward expansion law: H^2 = -(|kappa4^2|/3)(rho + lambda S^4) - K/a^2 (check6 sign).")
 print("     With rho > 0 and lambda >= 0, H^2 >= 0 forces K < 0, hence a universal linear term with gamma0 = 2 sqrt(-K) of the size of the")

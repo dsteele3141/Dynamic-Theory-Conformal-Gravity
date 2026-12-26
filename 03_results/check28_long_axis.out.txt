@@ -1,0 +1,28 @@
+[1] What multiplies the logarithm of the cut-off
+  [PASS] de Sitter far metric: coefficient of ln(zeta/epsilon) = (C^2 - Euler)/16 = -3H^4/2, a total derivative
+  [PASS] it does not depend on the position zeta of the other end: ln(epsilon) has the opposite coefficient and no zeta
+  [PASS] moving end in flat space: 3v^2/2 + 5v^4/8 (in 1/(k^2 zeta^4)): the v^4 term is there and carries no logarithm
+[2] Orders in 1/L when lengths are measured in sqrt(L): derivative ~ L^(-1/2), delta ~ 1/L, T ~ 1/L
+     relative order: {'S kinetic, S^2 R': 'L^0', 'Weyl': 'L^0', 'delta S^4': 'L^0', 'ln S (C^2 - Euler), v^4': 'L^-1', 'delta v^2': 'L^-1', 'sixth order': 'L^-2'}
+  [PASS] Mannheim's three terms are of one order; every other term is smaller by 1/L or more
+[3] The complete linear response of the edge, far metric free, against the local theory
+  [PASS] two forms of the exact response agree
+     L =    10: exact/local - 1 at p = mu/3, mu, 2mu: -0.00688, -0.0892, -0.647
+     L =   100: exact/local - 1 at p = mu/3, mu, 2mu: -0.000691, -0.00911, -0.0682
+     L =  1000: exact/local - 1 at p = mu/3, mu, 2mu: -6.91e-5, -0.000913, -0.00686
+     L = 10000: exact/local - 1 at p = mu/3, mu, 2mu: -6.91e-6, -9.14e-5, -0.000686
+  [PASS] the difference falls in proportion to 1/L (ratio 10 per decade, within 15%), mu^2 = 2/(ell D)
+  [PASS] the only growing mode of the exact kernel sits at p = 2 exp(L)/ell, beyond the cut-off exp(L)/ell
+  [PASS] and it is the only one: the bracket rises steadily with p
+[4] Matter with mass h S: trace of the whole stress tensor
+  [PASS] static spherical metric, any S(r): T_S^a_a = S (Box S - R S/6 - 4 lambda S^3)
+     The equation of S is Box S - R S/6 - 4 lambda S^3 + J = 0. For matter of mass hS (worldline or Dirac field) T_m^a_a = S J, so the total trace vanishes.
+[5] Scalar ripples: identity behind the proof
+  [PASS] u(-u'' + (u0''/u0) u) = u0^2 q'^2 - (u0^2 q q')', u = u0 q
+[6] Edge and wall: the p^4 term at finite distance
+     D = 1: -0.704553637, formula -0.704553638
+     D = 2: -0.943031473, formula -0.943031475
+     D = 4: -1.44123681, formula -1.44123681
+     D = 8: -2.44120328, formula -2.44120328
+  [PASS] p^4 coefficient = l1^3/4 [ln(p l1/2w) + gamma_E] - l2^2/4 [D - q l2(1 - w^2) + q^2 l2(1 - w^4)/4]
+ALL PASS

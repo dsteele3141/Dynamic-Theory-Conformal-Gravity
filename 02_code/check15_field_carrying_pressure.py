@@ -29,7 +29,7 @@ D = lambda q: sum(sp.diff(q, a[n])*a[n+1] for n in range(5))                    
 tab = {sp.diff(A, y, n): a[n] for n in range(1, 6)}; tab.update({sp.diff(f, y): s1, sp.diff(f, y, 2): s1*r1, sp.diff(Ph, y): p1, sp.diff(Ph, y, 2): p2, sp.diff(df, y): sp.Symbol('d1')})
 sy = lambda q: q.xreplace(tab).xreplace({A: a[0], f: F0, Ph: p0, df: sp.Symbol('d0')})
 dsol = sp.solve(sy(O[(0, 4)][1]), sp.Symbol('d0'))[0]              # constraint
-ok("constraint: df = 3(Phi' + 2A'Phi)/f' (sign as solved)", sp.simplify(sp.Abs(1)*(dsol*s1/(p1 + 2*a[1]*p0))**2 - 9) == 0)
+ok("constraint: df = -3(Phi' + 2A'Phi)/f'", sp.simplify(dsol*s1/(p1 + 2*a[1]*p0) + 3) == 0)
 K = dsol*s1/(p1 + 2*a[1]*p0); K = sp.simplify(K); d0 = K*(p1 + 2*a[1]*p0)/s1; d1 = K*(p2 + 2*a[2]*p0 + 2*a[1]*p1)/s1 - r1*d0
 g1 = r1 - a[1]/2; g2 = r2 - a[2]/2                                  # Phi = f' e^{-A/2} u
 t1 = a[2]/a[1] - sp.Rational(3, 2)*a[1] - r1; t2 = D(a[2]/a[1]) - sp.Rational(3, 2)*a[2] - r2     # (ln theta)'

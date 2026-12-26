@@ -19,9 +19,7 @@
   [PASS] c = |M|l = 3.0: warped Dirac equations solved by K(c+1/2), K(c-1/2)
   [PASS] c = 1.5, m l = 0.001: leakage Gamma/m = 1.571e-6, formula 2pi(c-1/2)/Gamma(c+1/2)^2 (ml/2)^(2c-1) gives 1.571e-6
   [PASS] c = 2.5, m l = 0.01: leakage Gamma/m = 1.963e-9, formula 2pi(c-1/2)/Gamma(c+1/2)^2 (ml/2)^(2c-1) gives 1.963e-9
-     Leakage along the mass axis IS non-conservation of mass (u4 not 0). Electron, M = 0.89 TeV (DT-YM's lower bound):
-       life > 1.2e24 yr needs |M|l > 4.83, i.e. l > 1.07e-18 m
-       life > 1e29 yr needs |M|l > 5.23, i.e. l > 1.16e-18 m
-       at the laboratory limit l = 14 micrometres: suppression exp(-1.78e+15)
+     This applies to a bound particle without conserved charge. Net charge cannot be lost: it is four-dimensional and conserved exactly.
+       example, a neutral particle with M = 0.89 TeV, m = 0.511 MeV and l = 14 micrometres: suppression exp(-1.78e+15)
   [PASS] WKB exponent: Int sqrt(M^2 - m^2 e^{2y/l}) dy = M l [arccosh(M/m) - sqrt(1 - m^2/M^2)]
 ALL PASS

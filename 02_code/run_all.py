@@ -1,8 +1,8 @@
-"""Re-run every script cited in the Supplementary Materials (check5-check21), four at a time, and compare the number of
+"""Re-run every script cited in the Supplementary Materials (check5-check21, check27 to check29), four at a time, and compare the number of
 passed checks with the number printed in the code index. Usage: python run_all.py [output folder]. Exit code 0 = all agree."""
 import os, pathlib, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
-EXPECTED = {5: 14, 6: 18, 7: 8, 8: 13, 9: 11, 10: 5, 11: 9, 12: 9, 13: 13, 14: 10, 15: 6, 16: 2, 17: 4, 18: 3, 19: 3, 20: 3, 21: 11}
+EXPECTED = {5: 14, 6: 18, 7: 8, 8: 13, 9: 11, 10: 5, 11: 9, 12: 9, 13: 13, 14: 10, 15: 6, 16: 2, 17: 4, 18: 3, 19: 3, 20: 3, 21: 11, 27: 10, 28: 11, 29: 9}
 ENV = {**os.environ, "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1", "MKL_NUM_THREADS": "1"}      # one thread each: much faster overall
 here = pathlib.Path(__file__).resolve().parent; out = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
 def run(n):
