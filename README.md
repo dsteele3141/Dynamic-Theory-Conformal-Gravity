@@ -2,7 +2,12 @@
 
 Code for:
 
-> Steele, D. *Einstein gravity and conformal gravity on one mass axis: a recovery from Dynamic Theory.* In preparation.
+> Steele, D. *Einstein gravity and conformal gravity on one mass axis: a recovery from Dynamic Theory.* Preprints.org, 2026, doi:[10.20944/preprints202612.3033.v1](https://doi.org/10.20944/preprints202612.3033.v1).
+
+**Web pages** (`webpages/`, served at
+<https://dsteele3141.github.io/Dynamic-Theory-Conformal-Gravity/webpages/>): the paper and the Supplementary Materials as web
+pages, with links to the code; a code map; and an Explainer that ties each step of the paper to the
+Supplementary Materials and the code, at three reading levels. Generated; text CC BY 4.0.
 
 Twenty Python scripts (172 checks) and two Lean files verify the derivations in the Supplementary Materials. The code index there gives the tag, such as [E1], that links each step to its script.
 
